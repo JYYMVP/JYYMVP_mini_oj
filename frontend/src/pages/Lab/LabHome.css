@@ -1,0 +1,77 @@
+.lab-home {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.intro-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.intro-card h2 {
+  color: #1890ff;
+  margin-bottom: 20px;
+}
+
+.honors-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.honors-card h2 {
+  color: #faad14;
+  margin-bottom: 20px;
+}
+
+.honor-item {
+  transition: all 0.3s;
+}
+
+.honor-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.members-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.members-card h2 {
+  color: #52c41a;
+  margin-bottom: 20px;
+}
+
+.member-card {
+  height: 100%;
+  transition: all 0.3s;
+  border-radius: 8px;
+}
+
+.member-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.cf-ranking-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.cf-ranking-card h2 {
+  color: #ff4d4f;
+  margin-bottom: 20px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .lab-home {
+    padding: 12px;
+  }
+
+  .honor-item img {
+    width: 80px !important;
+    height: 80px !important;
+  }
+}

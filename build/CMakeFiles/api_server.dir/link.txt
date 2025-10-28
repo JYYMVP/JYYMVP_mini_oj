@@ -1,0 +1,1 @@
+/usr/bin/c++  -pipe -g0 -O2 CMakeFiles/api_server.dir/src/api_server.cpp.o -o /home/Jyy666/mini_oj/bin/api_server  -Wl,-rpath,/usr/lib64/mysql /usr/lib64/libcurl.so /usr/lib64/libssl.so /usr/lib64/libcrypto.so /usr/lib64/mysql/libmysqlclient.so -lpthread 

@@ -1,0 +1,29 @@
+🎯 项目目标
+
+设计一个前后端分离的在线判题系统（mini OJ）
+
+支持：
+用户注册登录；
+题目浏览；
+提交 C / C++ 代码；
+后端编译 & 判题；
+显示用户统计（提交数、通过题数）；
+未来扩展（导入 Codeforces 题、排行榜等）。
+
+💾 功能需求分析
+模块	主要功能	涉及的表
+用户系统	注册、登录、统计过题情况	users、user_problem_status
+题目系统	展示题目、难度、时间/内存限制、标签	problems、problem_tags
+提交系统	存储用户提交的代码、语言、结果	submissions
+判题系统	记录判题日志、运行结果、测试点详情	results、submission_testcases
+统计系统	用户过题数、提交数	users（统计字段）
+管理扩展	导入 Codeforces 题、后台管理	problems（source/source_id 字段）
+📊 数据表设计思想
+表名	用途	核心字段	特点
+users	存储用户信息	username, password, accepted_count	记录 AC 次数、提交数、角色
+problems	存储题目信息	title, description, time_limit, memory_limit	每题独立时间/内存限制
+submissions	用户的提交记录	user_id, problem_id, code, result	外键关联用户与题目
+results	每个提交的运行日志	submission_id, details	存详细运行日志
+submission_testcases	每个测试点的执行结果	submission_id, testcase_name, result	支持部分通过
+problem_tags	题目标签	problem_id, tag	支持算法分类
+user_problem_status	用户在每道题的状态	user_id, problem_id, best_result	支持显示“已通过/未通过”

@@ -1,0 +1,4 @@
+/home/Jyy666/mini_oj/build/CMakeFiles/api_server.dir
+/home/Jyy666/mini_oj/build/CMakeFiles/judge_worker.dir
+/home/Jyy666/mini_oj/build/CMakeFiles/edit_cache.dir
+/home/Jyy666/mini_oj/build/CMakeFiles/rebuild_cache.dir
